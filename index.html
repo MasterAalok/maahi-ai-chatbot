@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Maahi AI - Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <div class="main-container">
+
+    <!-- TOP BAR -->
+
+    <header class="top-bar">
+
+  <button id="back-btn">
+    ← Back
+  </button>
+
+  <div class="logo">
+    Maahi AI
+  </div>
+
+</header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero-section">
+
+      <h1>
+        Where should we begin?
+      </h1>
+
+      <div class="suggestions">
+
+  <button class="suggestion-btn">
+    Portfolio Ideas
+  </button>
+
+  <button class="suggestion-btn">
+    Build a Chatbot
+  </button>
+
+  <button class="suggestion-btn">
+    Learn JavaScript
+  </button>
+
+</div>
+
+    </section>
+
+
+    <!-- CHAT AREA -->
+
+    <div class="chat-box" id="chat-box"></div>
+
+
+    <!-- INPUT FIXED BOTTOM -->
+
+    <div class="input-box">
+
+      <button class="icon-btn">
+        +
+      </button>
+
+      <input
+      type="text"
+      placeholder="Ask anything..."
+      id="user-input" />
+
+      <button class="send-btn" id="send-btn">
+        ↑
+      </button>
+
+    </div>
+
+  </div>
+  <div class="sidebar">
+
+  <div class="sidebar-top">
+
+    <button id="new-chat-btn">
+      + New Chat
+    </button>
+
+  </div>
+
+
+  <div class="history-list" id="history-list">
+
+  </div>
+
+</div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
